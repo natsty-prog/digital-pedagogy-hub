@@ -1,6 +1,6 @@
 import { Link, useRouterState } from "@tanstack/react-router";
 import { useState, useEffect } from "react";
-import { Menu, X, Settings } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { Logo } from "./Logo";
 
 const nav = [
@@ -59,13 +59,6 @@ export function SiteHeader() {
               })}
             </nav>
             <div className="flex items-center gap-1.5">
-              <Link
-                to="/admin"
-                className="hidden md:inline-grid place-items-center h-9 w-9 rounded-lg text-foreground/60 hover:text-primary hover:bg-primary/10 transition-colors"
-                aria-label="ניהול"
-              >
-                <Settings className="h-4 w-4" />
-              </Link>
               <button
                 aria-label="פתיחת תפריט"
                 className="md:hidden grid place-items-center h-10 w-10 rounded-lg hover:bg-foreground/5"
@@ -98,13 +91,6 @@ export function SiteHeader() {
                 {n.label}
               </Link>
             ))}
-            <Link
-              to="/admin"
-              onClick={() => setOpen(false)}
-              className="mt-3 px-4 py-3 text-base font-semibold rounded-xl bg-primary/10 text-primary"
-            >
-              <Settings className="inline h-4 w-4 ms-2" /> ניהול
-            </Link>
           </aside>
         </div>
       )}
